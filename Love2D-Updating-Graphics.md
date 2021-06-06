@@ -1,4 +1,5 @@
 Updating graphics usually takes place in the love.draw callback.
 
-**Love.graphics.print**
-This method will print text at a specified location on the screen, the text displays on the frame after the method is called.
+**Love.graphics methods**
+All love.graphics methods actually have their visual effect work on the frame after they're called.
+This might need to compared to other engines in the future.
